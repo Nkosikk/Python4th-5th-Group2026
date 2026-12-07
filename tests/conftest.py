@@ -3,7 +3,7 @@ from selenium import webdriver
 
 @pytest.fixture
 def setup(browser):
-    if browser.lower() == "Chrome":
+    if browser.lower() == 'Chrome':
         driver = webdriver.Chrome()
 
     elif browser.lower() == "edge":
