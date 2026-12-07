@@ -1,0 +1,1 @@
+pytest -s -v -m"Nkosi" --browser edge
