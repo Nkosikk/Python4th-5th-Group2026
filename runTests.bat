@@ -1,3 +1,7 @@
-cd C:\Users\njcel\Documents\Projects\Automation\Python4th-5th-Group2026
+
+# The below is to run the project without a report
 pytest -s -v -m"Nkosi" --browser edge
+
+# The below is to run the project with a report
+pytest -s -v -m"Nkosi" --alluredir="allure-results" --browser edge
 pause
