@@ -1,3 +1,5 @@
+import time
+
 import pytest
 
 from Pages.homePage import HomePage
@@ -14,4 +16,5 @@ class Test_Login:
         self.driver.maximize_window()
         self.hp = HomePage(self.driver)
         self.hp.clickLoginButton()
+        time.sleep(2)
         self.driver.quit()
