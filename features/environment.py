@@ -11,7 +11,7 @@ def before_scenario(context, scenario):
     elif context.browser == "edge":
         context.driver = webdriver.Edge()
     else:
-        context.driver = webdriver.Firefox()
+        context.driver = webdriver.Safari()
 
 
 def after_scenario(context, scenario):
