@@ -1,5 +1,6 @@
 import time
 
+import allure
 import pytest
 
 from Pages.homePage import HomePage
@@ -10,7 +11,8 @@ class Test_Login:
     url = ReadConfigUserInput().getURL()
 
     @pytest.mark.Nkosi
-    def test_loginToNdosiWebsite(self, setup):
+    @allure.severity(allure.severity_level.CRITICAL)
+    def test_loginToNdosiWebsite1(self, setup):
         self.driver = setup
         self.driver.get(self.url)
         self.driver.maximize_window()
