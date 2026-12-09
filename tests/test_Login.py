@@ -27,8 +27,10 @@ class Test_Login:
         self.hp.clickLoginButton()
         self.lp.enterEmail(self.email)
         self.lp.enterPassword(self.password)
+        allure.attach(self.driver.get_screenshot_as_png(), name="Login Screen", attachment_type=allure.attachment_type.PNG)
         self.lp.clickLoginSubmitButton()
         self.dp.verifyWelcomeMessageIsDisplayed()
+        allure.attach(self.driver.get_screenshot_as_png(), name="Login Success", attachment_type=allure.attachment_type.PNG)
 
 
         time.sleep(2)
