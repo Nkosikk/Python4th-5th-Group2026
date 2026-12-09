@@ -3,6 +3,7 @@ import time
 import allure
 import pytest
 
+from Pages.dashboardPage import DashBoardPage
 from Pages.homePage import HomePage
 from Pages.loginPage import LoginPage
 from utils.config_userInput_properties import ReadConfigUserInput
@@ -21,10 +22,13 @@ class Test_Login:
         self.driver.maximize_window()
         self.hp = HomePage(self.driver)
         self.lp = LoginPage(self.driver)
+        self.lp = LoginPage(self.driver)
+        self.dp = DashBoardPage(self.driver)
         self.hp.clickLoginButton()
         self.lp.enterEmail(self.email)
         self.lp.enterPassword(self.password)
         self.lp.clickLoginSubmitButton()
+        self.dp.verifyWelcomeMessageIsDisplayed()
 
 
         time.sleep(2)
