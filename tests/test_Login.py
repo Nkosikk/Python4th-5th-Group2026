@@ -11,6 +11,7 @@ from utils.config_userInput_properties import ReadConfigUserInput
 class Test_Login:
     url = ReadConfigUserInput().getURL()
     email = ReadConfigUserInput().getEmail()
+    password = ReadConfigUserInput().getPassword()
 
     @pytest.mark.Nkosi
     @allure.severity(allure.severity_level.CRITICAL)
@@ -22,5 +23,7 @@ class Test_Login:
         self.lp = LoginPage(self.driver)
         self.hp.clickLoginButton()
         self.lp.enterEmail(self.email)
+        self.lp.enterPassword(self.password)
+
         time.sleep(2)
         self.driver.quit()
