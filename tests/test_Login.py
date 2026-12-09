@@ -24,6 +24,8 @@ class Test_Login:
         self.hp.clickLoginButton()
         self.lp.enterEmail(self.email)
         self.lp.enterPassword(self.password)
+        self.lp.clickLoginSubmitButton()
+
 
         time.sleep(2)
         self.driver.quit()
