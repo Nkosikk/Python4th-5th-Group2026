@@ -10,7 +10,7 @@ def setup(browser):
         driver = webdriver.Edge()
 
     else:
-        driver = webdriver.Safari()
+        driver = webdriver.Firefox()
 
     return driver
 
