@@ -6,9 +6,9 @@ The test suite uses the Page Object pattern, configuration values stored in an I
 
 ## Prerequisites
 
-- Windows
+- Windows or Linux
 - Python 3.10 or newer
-- Microsoft Edge or another supported Selenium browser
+- Google Chrome, Microsoft Edge, or Firefox
 - Allure command-line tool (optional, for viewing HTML reports)
 
 ## Installation
@@ -100,3 +100,12 @@ Pass a browser name with `--browser`:
 ```powershell
 pytest -m "Nkosi" --browser edge
 ```
+
+Use `--headless` to run without a browser window:
+
+```powershell
+pytest --browser chrome --headless --alluredir=allure-results
+```
+
+GitHub Actions runs this command on an Ubuntu runner. Local runs remain headed
+unless `--headless` is supplied.
