@@ -109,3 +109,5 @@ pytest --browser chrome --headless --alluredir=allure-results
 
 GitHub Actions runs this command on an Ubuntu runner. Local runs remain headed
 unless `--headless` is supplied.
+
+# to be deleted
