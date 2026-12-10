@@ -20,6 +20,7 @@ class Test_Login:
         self.driver = setup
         self.driver.get(self.url)
         self.driver.maximize_window()
+        allure.attach(self.driver.get_screenshot_as_png(), name="home page", attachment_type=allure.attachment_type.PNG)
         self.hp = HomePage(self.driver)
         self.lp = LoginPage(self.driver)
         self.lp = LoginPage(self.driver)
